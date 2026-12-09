@@ -15,7 +15,13 @@ license = "MIT"
 authors = [
     { name = "Tadas Gedgaudas", email = "tadas.gedgaudas@oxylabs.io" },
 ]
-dynamic = ["version"]
+version = "1.1.1"
+dependencies = [
+    "matplotlib>=3.9.2,<3.10.0",
+    "noise>=1.2.2,<1.3.0",
+    "pyhm>=0.0.7,<0.1.0",
+    "typer>=0.12.5,<0.13.0",
+]
 
 [project.urls]
 Homepage = "https://oxylabs.io"
@@ -78,9 +84,6 @@ min-similarity-lines = 15
 
 [tool.pylint.'DESIGN']
 max-args=10
-
-[tool.hatch.version]
-path = "oxymouse/__init__.py"
 
 [build-system]
 requires = ["hatchling >= 1.7.0"]
