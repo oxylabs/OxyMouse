@@ -87,27 +87,27 @@ movements = mouse.generate_scroll_coordinates()
 The Bezier algorithm generates mouse movements using the Bezier curve.
 Perfect for moving to click a button
 
-![bezier.png](imgs/bezier.png)
+![bezier.png](https://raw.githubusercontent.com/oxylabs/OxyMouse/master/imgs/bezier.png)
 
 ### Gaussian
 
 The Gaussian algorithm generates mouse movements using the Gaussian distribution.
 Perfect for simulating human-like mouse movements
 
-![gaussian.png](imgs/gaussian.png)
+![gaussian.png](https://raw.githubusercontent.com/oxylabs/OxyMouse/master/imgs/gaussian.png)
 
 ### Perlin
 
 The Perlin algorithm generates mouse movements using the Perlin noise.
 Perfect for simulating human-like mouse movements
 
-![perlin.png](imgs/perlin.png)
+![perlin.png](https://raw.githubusercontent.com/oxylabs/OxyMouse/master/imgs/perlin.png)
 
 ### OxyMouse
 
 Custom algorithm that generates mouse movements using a custom algorithm.
 
-![oxy.png](imgs/oxy.png)
+![oxy.png](https://raw.githubusercontent.com/oxylabs/OxyMouse/master/imgs/oxy.png)
 
 ### Testing
 
